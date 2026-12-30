@@ -109,6 +109,46 @@ docker run --rm -it --user $(id -u):$(id -g) \
 
 [Also see the **docker-compose** example file.](./docker-compose.yml)
 
+
+## Shell Completion
+
+Optional. Enable tab completion for `kobodl` to suggest commands and options.
+
+### Bash
+
+Add this to `~/.bashrc`:
+
+```bash copy
+eval "$(_KOBODL_COMPLETE=bash_source kobodl)"
+```
+
+### Zsh
+
+Add this to `~/.zshrc`:
+
+```zsh copy
+eval "$(_KOBODL_COMPLETE=zsh_source kobodl)"
+```
+
+### Fish
+
+Generate the completions and save them in `~/.config/fish/completions/kobodl.fish`.
+
+```fish copy
+_KOBODL_COMPLETE=fish_source kobodl > ~/.config/fish/completions/kobodl.fish
+```
+
+### PowerShell
+
+Add this to your PowerShell profile (the path of `$PROFILE`):
+
+```powershell copy
+$env:_FOO_BAR_COMPLETE = 'powershell_source'
+foo-bar | Out-String | Invoke-Expression
+Remove-Item Env:_FOO_BAR_COMPLETE
+```
+
+
 ## Usage
 
 General usage documentation.
@@ -138,7 +178,7 @@ kobodl book list --read
 kobodl book list --help
 
 # Download a single book with default options when only 1 user exists
-# default output directory is `./kobo_downloads` 
+# default output directory is `./kobo_downloads`
 kobodl book get c1db3f5c-82da-4dda-9d81-fa718d5d1d16
 
 # Download a single book with advanced options
