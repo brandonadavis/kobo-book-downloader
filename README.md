@@ -10,7 +10,8 @@
 
 This is a hard fork of [kobo-book-downloader](https://github.com/TnS-hun/kobo-book-downloader), a command line tool to download and remove Digital Rights Management (DRM) protection from media legally purchased from [Rakuten Kobo](https://www.kobo.com/). The resulting [EPUB](https://en.wikipedia.org/wiki/EPUB) files can be read with, amongst others, [KOReader](https://github.com/koreader/koreader).
 
-> **NOTE:** You must have a kobo email login.  See "I can't log in" in the troubleshooting section for how to workaround this requirement.
+> [!NOTE]
+> You must have a kobo email login.  See "I can't log in" in the troubleshooting section for how to workaround this requirement.
 
 ## Features
 
@@ -86,7 +87,8 @@ wget "https://github.com/brandonadavis/kobo-book-downloader/releases/latest/down
 
 ### docker
 
-> *Note*: for rootless docker installations (uncommon), omit the `--user` argument.
+> [!Note]
+> For rootless docker installations (uncommon), omit the `--user` argument.
 
 ``` bash
 # list users
@@ -153,7 +155,8 @@ Remove-Item Env:_FOO_BAR_COMPLETE
 
 General usage documentation.
 
-> **Note**: These are commands you type into a shell prompt like Terminal (Ubuntu, MacOS) or Powershell or CMD (Windows).  You may need to replace `kobodl` with `./kobodl.exe`, `./kobodl-macos-latest`, or something else, depending on which installation method you chose.
+> [!NOTE]
+> These are commands you type into a shell prompt like Terminal (Ubuntu, MacOS) or Powershell or CMD (Windows).  You may need to replace `kobodl` with `./kobodl.exe`, `./kobodl-macos-latest`, or something else, depending on which installation method you chose.
 
 ``` bash
 # Get started by adding one or more users
