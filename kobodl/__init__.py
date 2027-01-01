@@ -5,10 +5,11 @@ import click
 from kobodl.app import app
 from kobodl.debug import debug_data
 from kobodl.globals import Globals
+from kobodl.globals import CONTEXT_SETTINGS
 from kobodl.settings import Settings
 
 
-@click.group()
+@click.group(context_settings=CONTEXT_SETTINGS)
 @click.option(
     '--fmt',
     type=click.STRING,
